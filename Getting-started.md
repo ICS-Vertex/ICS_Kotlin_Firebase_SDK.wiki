@@ -1,5 +1,3 @@
-# ICS Kotlin Firebase SDK
-
 Available product from firebase
 * Authentication
 * Realtime database
