@@ -52,11 +52,11 @@ authentication.beforeAuthStateChanged { userObject ->
 # Update functions for user
 
 ## Update user profile
-userObject is the value from the user field from the sign in responses
+user is the value from the user field from the sign in responses
 ```kotlin
 import firebase.Firebase.Auth.Companion.updateProfile
 
-userObject.user.updateProfile { 
+user.updateProfile { 
     displayName = ""
     photoUrl = ""
 }
