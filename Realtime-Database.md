@@ -114,10 +114,14 @@ The function expects a function block that will be triggered everytime a value o
 import firebase.Firebase.Database.Companion.ref
 import firebase.Firebase.Database.Companion.onValue
 
-database.ref("test", "location").onValue { 
+val valueListener = database.ref("test", "location").onValue { 
     // this = the snapshot object 
     // Succesfull promise
 }.catch { 
     // Error promise
 }
+
+// To unsubscribe the listener just call it
+valueListener()
 ```
+
