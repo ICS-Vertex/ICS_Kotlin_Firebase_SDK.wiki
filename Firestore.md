@@ -74,8 +74,17 @@ collectionSnapshot()
 
 # Documents
 
+## Get document reference
+To get a document reference call the `.doc("name")` function
+
+```kotlin
+import firebase.Firebase.Store.Companion.doc
+
+fireStore.collection("test").doc("testingDocument") //This returns a document reference
+```
+
 ## Get document
-To get a single document you call the `.doc("name") on the collection reference to get a document reference.
+To get a single document you call the `.doc("name")` on the collection reference to get a document reference.
 
 on the document reference you can call the `.getDoc()` function that return a promise with the firestore document
 
