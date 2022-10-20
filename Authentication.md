@@ -31,7 +31,7 @@ authentication.signInWithPopup(GoogleAuthProvider()).then { userObject ->
 ```
 
 # Track authentication state
-The onAuthStateChanged function will be trigger every time the authentication is changed
+The onAuthStateChanged function will trigger every time the authentication is changed
 ```kotlin
 import firebase.Firebase.Auth.Companion.onAuthStateChanged
 
@@ -40,7 +40,7 @@ authentication.onAuthStateChanged { userObject ->
 }
 ```
 
-The beforeAuthSateChanged function will be trigger every time before the auth stat will change
+The beforeAuthSateChanged function will trigger every time before the auth stat will change
 ```kotlin
 import firebase.Firebase.Auth.Companion.beforeAuthStateChanged
 
