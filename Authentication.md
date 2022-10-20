@@ -9,7 +9,7 @@ authentication.createUser("test@test.nl", "password").then { userObject ->
 }
 ```
 
-# Sign in
+# Sign in & out
 
 ## Sign in wit email and password
 ```kotlin
@@ -17,6 +17,8 @@ import firebase.Firebase.Auth.Companion.signIn
 
 authentication.signIn( "test@test.nl" , "password").then { userObject ->
     //Do something with the user
+}.catch {
+    // Error promise
 }
 ```
 
@@ -27,6 +29,17 @@ import firebase.wrappers.authentication.GoogleAuthProvider
 
 authentication.signInWithPopup(GoogleAuthProvider()).then { userObject ->
     //Do something with the user
+}.catch {
+    // Error promise
+}
+```
+
+## Sign out user
+```kotlin
+authentication.signOut().then {
+    // Successfull promise
+}.catch {
+    // Error promise
 }
 ```
 
@@ -50,14 +63,36 @@ authentication.beforeAuthStateChanged { userObject ->
 ```
 
 # Update functions for user
+user is the value from the user field from the sign in responses
 
 ## Update user profile
-user is the value from the user field from the sign in responses
 ```kotlin
 import firebase.Firebase.Auth.Companion.updateProfile
 
 user.updateProfile { 
     displayName = ""
     photoUrl = ""
+}.then {
+    // Successfull promise
+}.catch {
+    // Error promise
+}
+```
+
+## Update user email
+```kotlin
+user.updateEmail("test@test.nl").then {
+    // Successfull promise
+}.catch {
+    // Error promise
+}
+```
+
+## Update user password
+```kotlin
+user.updatePassword("newPassword").then {
+    // Successfull promise
+}.catch {
+    // Error promise
 }
 ```
