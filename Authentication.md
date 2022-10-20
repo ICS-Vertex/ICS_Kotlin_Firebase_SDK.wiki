@@ -5,7 +5,7 @@
 import firebase.Firebase.Auth.Companion.createUser
 
 authentication.createUser("test@test.nl", "password").then { userObject ->
-    //Do somethign with the user
+    //Do something with the user
 }
 ```
 
@@ -16,7 +16,7 @@ authentication.createUser("test@test.nl", "password").then { userObject ->
 import firebase.Firebase.Auth.Companion.signIn
 
 authentication.signIn( "test@test.nl" , "password").then { userObject ->
-    //Do somethign with the user
+    //Do something with the user
 }
 ```
 
@@ -26,7 +26,7 @@ import firebase.Firebase.Auth.Companion.signInWithPopup
 import firebase.wrappers.authentication.GoogleAuthProvider
 
 authentication.signInWithPopup(GoogleAuthProvider()).then { userObject ->
-    //Do somethign with the user
+    //Do something with the user
 }
 ```
 
@@ -36,7 +36,7 @@ The onAuthStateChanged function will be trigger every time the authentication is
 import firebase.Firebase.Auth.Companion.onAuthStateChanged
 
 authentication.onAuthStateChanged { userObject ->
-    //Do somethign with the user
+    //Do something with the user
 }
 ```
 
@@ -45,7 +45,7 @@ The beforeAuthSateChanged function will be trigger every time before the auth st
 import firebase.Firebase.Auth.Companion.beforeAuthStateChanged
 
 authentication.beforeAuthStateChanged { userObject ->
-    //Do somethign with the user
+    //Do something with the user
 }
 ```
 
