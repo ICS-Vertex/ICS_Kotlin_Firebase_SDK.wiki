@@ -26,7 +26,7 @@ fireStore.collection("test").getDocs().then{ snapshot ->
 }
 ```
 
-## Query document from a collection
+## Query documents from a collection
 To query on documents from a collection call the `.query()` on the collection reference.
 This functions expects query options.
 
